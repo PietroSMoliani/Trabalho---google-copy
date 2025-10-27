@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Google (cópia) — Imagens</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top-right">
+<nav>
+<a href="index.html">Pesquisa</a>
+<a href="advanced.html">Pesquisa Avançada</a>
+</nav>
+</header>
+
+
+<main class="center">
+<div class="logo small" aria-hidden="true">Google Imagens</div>
+
+
+<form class="search-form" action="https://www.google.com/search" method="get" role="search">
+<label for="q_img" class="sr-only">Pesquisar imagens</label>
+<input id="q_img" name="q" type="search" placeholder="Pesquisar imagens" required>
+<!-- parâmetro udm=2 para modo imagens -->
+<input type="hidden" name="udm" value="2">
+
+
+<div class="buttons">
+<input class="btn" type="submit" value="Pesquisar imagens">
+</div>
+</form>
+
+
+<footer class="foot-links">
+<a href="index.html">Voltar à página principal</a>
+</footer>
+</main>
+</body>
+</html>
